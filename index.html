@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════════════════════════════════
+       SEO META TAGS
+  ═══════════════════════════════════════════ -->
+  <title>Clínica Odonto Prime | Dentista em Bauru-SP – Implantes, Ortodontia e Estética Dental</title>
+  <meta name="description" content="Clínica Odonto Prime em Bauru-SP. Implantes dentários, ortodontia, lentes de contato dental, clareamento e muito mais. Agende sua avaliação gratuita e transforme seu sorriso hoje." />
+  <meta name="keywords" content="dentista bauru, clínica odontológica bauru, implante dentário bauru, ortodontia bauru, lente de contato dental, clareamento dental bauru, harmonização orofacial" />
+  <meta name="author" content="Clínica Odonto Prime" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.odontoprime.com.br/" />
+  <meta name="theme-color" content="#1A4B6E" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Clínica Odonto Prime | Dentista em Bauru-SP" />
+  <meta property="og:description" content="Implantes, ortodontia, lentes de contato e estética dental em Bauru-SP. Tecnologia 3D e profissionais especialistas. Avaliação gratuita!" />
+  <meta property="og:url"         content="https://www.odontoprime.com.br/" />
+  <meta property="og:image"       content="https://www.odontoprime.com.br/og-image.jpg" />
+  <meta property="og:locale"      content="pt_BR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Clínica Odonto Prime | Dentista em Bauru-SP" />
+  <meta name="twitter:description" content="Implantes, ortodontia e estética dental em Bauru. Agende gratuitamente!" />
+
+  <!-- Schema.org Dentist -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Clínica Odonto Prime",
+    "image": "https://www.odontoprime.com.br/og-image.jpg",
+    "url": "https://www.odontoprime.com.br",
+    "telephone": "+55-14-99123-4567",
+    "email": "contato@odontoprime.com.br",
+    "priceRange": "$$",
+    "description": "Clínica odontológica especializada em implantes, ortodontia, lentes de contato dental e estética dental em Bauru-SP.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Nações Unidas, 1234 – Sala 201 – Centro",
+      "addressLocality": "Bauru",
+      "addressRegion": "SP",
+      "postalCode": "17010-100",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -22.3246,
+      "longitude": -49.0710
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "13:00" }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/odontoprime",
+      "https://www.facebook.com/odontoprime"
+    ]
+  }
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quanto tempo dura um implante dentário?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Com os cuidados corretos, um implante dentário pode durar a vida toda. Nossos implantes utilizam titânio de alta pureza com tecnologia osteointegradora." }
+      },
+      {
+        "@type": "Question",
+        "name": "O clareamento dental danifica o esmalte?",
+        "acceptedAnswer": { "@type": "Answer", "text": "O clareamento dental feito por profissional é seguro e não danifica o esmalte quando realizado com protocolo adequado e produtos certificados." }
+      },
+      {
+        "@type": "Question",
+        "name": "Qual a diferença entre aparelho fixo e invisível?",
+        "acceptedAnswer": { "@type": "Answer", "text": "O aparelho fixo tradicional usa bráquetes metálicos ou cerâmicos. O alinhador invisível (Invisalign) é removível, estético e praticamente imperceptível." }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+
+  <!-- DaisyUI + Tailwind -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:  { DEFAULT: '#1A4B6E', light: '#2563A0', dark: '#0F2F45' },
+            cyan:  { DEFAULT: '#00C2CB', light: '#E0F9FA', dark: '#009AA2' },
+            mint:  { DEFAULT: '#F0FAF9' },
+            white: '#FFFFFF',
+            slate: { DEFAULT: '#F4F7FA', dark: '#64748B' },
+          },
+          fontFamily: {
+            sans:  ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['DM Serif Display', 'serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --navy:  #1A4B6E;
+      --cyan:  #00C2CB;
+      --mint:  #F0FAF9;
+      --white: #FFFFFF;
+    }
+
+    *, *::before, *::after { scroll-behavior: smooth; box-sizing: border-box; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #fff; color: #1e293b; }
+    h1,h2,h3 { font-family: 'DM Serif Display', serif; }
+
+    /* ──────────────────────────────
+       GRADIENTS & BACKGROUNDS
+    ────────────────────────────── */
+    .grad-main   { background: linear-gradient(135deg, #1A4B6E 0%, #2563A0 60%, #00C2CB 100%); }
+    .grad-cyan   { background: linear-gradient(135deg, #00C2CB, #2563A0); }
+    .grad-soft   { background: linear-gradient(180deg, #F0FAF9 0%, #ffffff 100%); }
+    .grad-dark   { background: linear-gradient(135deg, #0F2F45 0%, #1A4B6E 100%); }
+    .text-grad   { background: linear-gradient(90deg, #00C2CB, #2563A0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+    /* ──────────────────────────────
+       NAVBAR
+    ────────────────────────────── */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 9000;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(0,194,203,0.12);
+      transition: box-shadow 0.3s ease;
+    }
+    #navbar.scrolled { box-shadow: 0 4px 32px rgba(26,75,110,0.1); }
+
+    .nav-link {
+      font-size: 0.82rem; font-weight: 600; letter-spacing: 0.06em;
+      text-transform: uppercase; color: #1A4B6E; text-decoration: none;
+      position: relative; transition: color 0.3s;
+    }
+    .nav-link::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px;
+      background: linear-gradient(90deg, #00C2CB, #2563A0);
+      transition: width 0.3s ease; border-radius: 2px;
+    }
+    .nav-link:hover { color: #00C2CB; }
+    .nav-link:hover::after { width: 100%; }
+
+    #mobile-menu { display: none; background: rgba(255,255,255,0.97); backdrop-filter: blur(14px); border-top: 1px solid rgba(0,194,203,0.15); }
+    #mobile-menu.open { display: block; }
+
+    /* ──────────────────────────────
+       BUTTONS
+    ────────────────────────────── */
+    .btn-main {
+      background: linear-gradient(135deg, #00C2CB, #2563A0);
+      color: #fff; border: none; border-radius: 3rem;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700;
+      letter-spacing: 0.04em; padding: 0.9rem 2rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 28px rgba(0,194,203,0.35);
+      cursor: pointer;
+    }
+    .btn-main:hover { transform: translateY(-3px); box-shadow: 0 14px 36px rgba(0,194,203,0.5); filter: brightness(1.05); }
+
+    .btn-outline {
+      background: transparent; color: #fff;
+      border: 2px solid rgba(255,255,255,0.75);
+      border-radius: 3rem; font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700; letter-spacing: 0.04em; padding: 0.9rem 2rem;
+      transition: all 0.3s ease; cursor: pointer;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.15); border-color: #fff; transform: translateY(-3px); }
+
+    .btn-ghost-navy {
+      background: transparent; color: #1A4B6E;
+      border: 2px solid #1A4B6E; border-radius: 3rem;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700;
+      letter-spacing: 0.04em; padding: 0.8rem 1.8rem;
+      transition: all 0.3s ease; cursor: pointer;
+    }
+    .btn-ghost-navy:hover { background: #1A4B6E; color: #fff; transform: translateY(-2px); }
+
+    /* ──────────────────────────────
+       HERO
+    ────────────────────────────── */
+    .hero-section {
+      min-height: 100vh; position: relative; overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background-image: url('https://img.freepik.com/free-photo/dentist-examining-patient-teeth_23-2148369297.jpg');
+      background-size: cover; background-position: center 20%; z-index: 0;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(105deg, rgba(10,28,45,0.88) 0%, rgba(26,75,110,0.75) 45%, rgba(0,194,203,0.35) 100%);
+      z-index: 1;
+    }
+    .hero-content { position: relative; z-index: 2; }
+
+    /* ──────────────────────────────
+       BADGE
+    ────────────────────────────── */
+    .badge-section {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(0,194,203,0.12); border: 1px solid rgba(0,194,203,0.35);
+      color: #00C2CB; font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      padding: 0.35rem 1rem; border-radius: 2rem;
+    }
+    .badge-white {
+      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.3);
+      color: rgba(255,255,255,0.85);
+    }
+
+    /* ──────────────────────────────
+       ORNAMENT
+    ────────────────────────────── */
+    .ornament { display: flex; align-items: center; gap: 0.75rem; justify-content: center; }
+    .ornament-line { height: 1px; width: 50px; background: linear-gradient(90deg, transparent, #00C2CB, transparent); }
+
+    /* ──────────────────────────────
+       SERVICE CARDS
+    ────────────────────────────── */
+    .serv-card {
+      background: #fff; border-radius: 1.5rem;
+      border: 1px solid rgba(0,194,203,0.12);
+      overflow: hidden; transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .serv-card:hover { transform: translateY(-8px); box-shadow: 0 24px 64px rgba(26,75,110,0.14); }
+    .serv-card .card-img { width: 100%; height: 210px; object-fit: cover; transition: transform 0.55s ease; }
+    .serv-card:hover .card-img { transform: scale(1.06); }
+    .serv-icon {
+      width: 60px; height: 60px; border-radius: 50%;
+      background: linear-gradient(135deg, #00C2CB, #2563A0);
+      display: flex; align-items: center; justify-content: center;
+      margin: -30px auto 0; position: relative; z-index: 2;
+      box-shadow: 0 8px 24px rgba(0,194,203,0.4);
+    }
+
+    /* ──────────────────────────────
+       COUNTER
+    ────────────────────────────── */
+    .counter-wrap {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 1.25rem; backdrop-filter: blur(8px);
+    }
+
+    /* ──────────────────────────────
+       TECHNOLOGY CARD
+    ────────────────────────────── */
+    .tech-card {
+      background: #fff; border-radius: 1.25rem;
+      border: 1px solid rgba(0,194,203,0.15);
+      padding: 1.75rem; transition: all 0.3s ease;
+    }
+    .tech-card:hover { box-shadow: 0 16px 48px rgba(0,194,203,0.14); transform: translateY(-4px); border-color: #00C2CB; }
+
+    /* ──────────────────────────────
+       TESTIMONIALS
+    ────────────────────────────── */
+    .test-card {
+      background: #fff; border-radius: 1.5rem;
+      border: 1px solid rgba(26,75,110,0.1);
+      transition: box-shadow 0.3s ease;
+    }
+    .test-card:hover { box-shadow: 0 16px 48px rgba(26,75,110,0.1); }
+
+    /* ──────────────────────────────
+       FAQ ACCORDION
+    ────────────────────────────── */
+    .faq-item { border: 1px solid rgba(0,194,203,0.2); border-radius: 1rem; overflow: hidden; margin-bottom: 0.75rem; }
+    .faq-btn {
+      width: 100%; display: flex; align-items: center; justify-content: space-between;
+      padding: 1.1rem 1.4rem; background: #fff; cursor: pointer;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600;
+      font-size: 0.9rem; color: #1A4B6E; text-align: left; border: none;
+      transition: background 0.3s ease;
+    }
+    .faq-btn:hover { background: #F0FAF9; }
+    .faq-btn.open { background: #F0FAF9; color: #00C2CB; }
+    .faq-icon { transition: transform 0.3s ease; color: #00C2CB; flex-shrink: 0; }
+    .faq-btn.open .faq-icon { transform: rotate(45deg); }
+    .faq-body { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; background: #F0FAF9; }
+    .faq-body.open { max-height: 300px; padding: 0 1.4rem 1.2rem; }
+    .faq-body p { font-size: 0.875rem; color: #64748B; line-height: 1.7; }
+
+    /* ──────────────────────────────
+       PARALLAX CTA
+    ────────────────────────────── */
+    .parallax-cta {
+      background-image: url('https://img.freepik.com/free-photo/happy-female-patient-dentist-office-pointing-her-smile_23-2148029388.jpg');
+      background-attachment: fixed; background-size: cover; background-position: center; position: relative;
+    }
+    .parallax-cta::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(10,28,45,0.88), rgba(0,194,203,0.55)); }
+
+    /* ──────────────────────────────
+       BEFORE / AFTER
+    ────────────────────────────── */
+    .ba-card { border-radius: 1.25rem; overflow: hidden; position: relative; }
+    .ba-card img { width: 100%; height: 260px; object-fit: cover; display: block; transition: transform 0.55s ease; }
+    .ba-card:hover img { transform: scale(1.04); }
+    .ba-label {
+      position: absolute; top: 1rem; left: 1rem;
+      background: linear-gradient(135deg, #00C2CB, #2563A0);
+      color: #fff; font-size: 0.65rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 0.3rem 0.75rem; border-radius: 2rem;
+    }
+
+    /* ──────────────────────────────
+       WHATSAPP FLOAT
+    ────────────────────────────── */
+    .wa-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 9999; }
+    .wa-float a {
+      display: flex; align-items: center; justify-content: center;
+      width: 62px; height: 62px; background: #25D366;
+      border-radius: 50%; box-shadow: 0 8px 28px rgba(37,211,102,0.45);
+      font-size: 1.85rem; color: #fff; text-decoration: none;
+      animation: waP 2.5s infinite; transition: transform 0.3s;
+    }
+    .wa-float a:hover { transform: scale(1.12); animation: none; }
+    .wa-tip {
+      position: absolute; right: 74px; top: 50%; transform: translateY(-50%);
+      background: #1A4B6E; color: #fff; font-size: 0.76rem; font-weight: 700;
+      white-space: nowrap; padding: 0.45rem 0.9rem; border-radius: 0.5rem;
+      opacity: 0; pointer-events: none; transition: opacity 0.3s; letter-spacing: 0.03em;
+    }
+    .wa-float:hover .wa-tip { opacity: 1; }
+    @keyframes waP { 0%,100%{transform:scale(1)} 50%{transform:scale(1.07)} }
+
+    /* ──────────────────────────────
+       SCROLL TOP
+    ────────────────────────────── */
+    .scroll-top {
+      position: fixed; bottom: 6rem; right: 2.1rem; z-index: 9998;
+      opacity: 0; pointer-events: none; transition: opacity 0.4s ease;
+    }
+    .scroll-top.visible { opacity: 1; pointer-events: all; }
+
+    /* ──────────────────────────────
+       FORM
+    ────────────────────────────── */
+    .f-input {
+      background: #fff; border: 1.5px solid rgba(0,194,203,0.25);
+      border-radius: 0.75rem; padding: 0.85rem 1rem;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.88rem;
+      width: 100%; transition: border-color 0.3s, box-shadow 0.3s; outline: none;
+      color: #1e293b;
+    }
+    .f-input:focus { border-color: #00C2CB; box-shadow: 0 0 0 3px rgba(0,194,203,0.12); }
+
+    /* ──────────────────────────────
+       PLAN CARD
+    ────────────────────────────── */
+    .plan-card {
+      background: #fff; border-radius: 1.5rem;
+      border: 2px solid rgba(0,194,203,0.15);
+      transition: all 0.3s ease;
+    }
+    .plan-card.featured {
+      border-color: #00C2CB;
+      box-shadow: 0 20px 60px rgba(0,194,203,0.2);
+      transform: scale(1.03);
+    }
+    .plan-card:hover:not(.featured) { border-color: #00C2CB; box-shadow: 0 12px 40px rgba(0,194,203,0.12); }
+
+    /* ──────────────────────────────
+       STEP CONNECTOR
+    ────────────────────────────── */
+    .step-line { width: 2px; height: 44px; background: linear-gradient(180deg, #00C2CB, #2563A0); margin: 0 auto; }
+
+    /* STARS */
+    .stars { color: #F59E0B; }
+
+    @media (max-width: 768px) {
+      .hero-section { min-height: 100svh; }
+      .plan-card.featured { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ══════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════ -->
+<header id="navbar">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-2.5 group">
+      <div class="w-9 h-9 rounded-xl grad-cyan flex items-center justify-center shadow group-hover:scale-105 transition-transform">
+        <i class="fa-solid fa-tooth text-white text-base"></i>
+      </div>
+      <div class="leading-tight">
+        <span class="font-bold text-navy text-lg" style="font-family:'Plus Jakarta Sans',sans-serif; letter-spacing:-0.02em;">Odonto<span style="color:#00C2CB;">Prime</span></span>
+        <span class="block text-[0.58rem] tracking-[0.2em] uppercase text-slate-dark">Clínica Odontológica</span>
+      </div>
+    </a>
+
+    <!-- Desktop menu -->
+    <div class="hidden md:flex items-center gap-7">
+      <a href="#sobre"       class="nav-link">Sobre</a>
+      <a href="#servicos"    class="nav-link">Tratamentos</a>
+      <a href="#tecnologia"  class="nav-link">Tecnologia</a>
+      <a href="#resultados"  class="nav-link">Resultados</a>
+      <a href="#depoimentos" class="nav-link">Depoimentos</a>
+      <a href="#faq"         class="nav-link">FAQ</a>
+      <a href="#contato"     class="nav-link">Contato</a>
+    </div>
+
+    <!-- CTA Desktop -->
+    <a href="https://wa.me/5514991234567?text=Olá!%20Quero%20agendar%20minha%20avaliação%20gratuita%20na%20Odonto%20Prime."
+       target="_blank" rel="noopener"
+       class="hidden md:flex btn-main items-center gap-2 text-sm">
+      <i class="fa-brands fa-whatsapp text-lg"></i> Agendar Grátis
+    </a>
+
+    <!-- Hamburger -->
+    <button id="menu-toggle" class="md:hidden w-10 h-10 flex flex-col justify-center items-center gap-[5px] rounded-lg hover:bg-cyan-light transition-colors" aria-label="Menu">
+      <span class="w-5 h-0.5 bg-navy rounded transition-all duration-300"></span>
+      <span class="w-5 h-0.5 bg-navy rounded transition-all duration-300"></span>
+      <span class="w-5 h-0.5 bg-navy rounded transition-all duration-300"></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="px-6 py-4 space-y-2">
+    <a href="#sobre"       class="block nav-link py-2.5 border-b border-cyan-light">Sobre</a>
+    <a href="#servicos"    class="block nav-link py-2.5 border-b border-cyan-light">Tratamentos</a>
+    <a href="#tecnologia"  class="block nav-link py-2.5 border-b border-cyan-light">Tecnologia</a>
+    <a href="#resultados"  class="block nav-link py-2.5 border-b border-cyan-light">Resultados</a>
+    <a href="#depoimentos" class="block nav-link py-2.5 border-b border-cyan-light">Depoimentos</a>
+    <a href="#faq"         class="block nav-link py-2.5 border-b border-cyan-light">FAQ</a>
+    <a href="#contato"     class="block nav-link py-2.5">Contato</a>
+    <a href="https://wa.me/5514991234567?text=Olá!%20Quero%20agendar%20minha%20avaliação%20gratuita."
+       target="_blank" rel="noopener"
+       class="btn-main flex items-center justify-center gap-2 text-sm w-full mt-4">
+      <i class="fa-brands fa-whatsapp text-lg"></i> Agendar Avaliação Gratuita
+    </a>
+  </div>
+</header>
+
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<section class="hero-section" id="hero" aria-label="Seção principal">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content flex items-center min-h-screen px-4 sm:px-6 max-w-7xl mx-auto">
+    <div class="max-w-2xl pt-24 pb-12">
+
+      <div class="badge-section badge-white mb-6" data-aos="fade-down" data-aos-duration="800">
+        <i class="fa-solid fa-award text-xs"></i>
+        Referência em Odontologia em Bauru · Desde 2012
+      </div>
+
+      <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl text-white font-normal leading-[1.1] mb-6"
+          data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+        O sorriso que<br />
+        <em class="not-italic" style="color:#00C2CB;">você sempre</em><br />
+        quis ter
+      </h1>
+
+      <p class="text-white/80 text-base sm:text-lg leading-relaxed mb-8 font-light max-w-lg"
+         data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+        Implantes, ortodontia, lentes de contato dental e muito mais — com tecnologia de tomografia 3D, equipe especialista e resultado natural garantido.
+      </p>
+
+      <div class="flex flex-wrap gap-4 mb-10" data-aos="fade-up" data-aos-duration="900" data-aos-delay="300">
+        <a href="https://wa.me/5514991234567?text=Olá!%20Quero%20agendar%20minha%20avaliação%20gratuita%20na%20Odonto%20Prime."
+           target="_blank" rel="noopener"
+           class="btn-main flex items-center gap-2 text-sm">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          Avaliação 100% Gratuita
+        </a>
+        <a href="#servicos" class="btn-outline flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-circle-play"></i>
+          Ver Tratamentos
+        </a>
+      </div>
+
+      <!-- Trust badges -->
+      <div class="flex flex-wrap gap-5" data-aos="fade-up" data-aos-duration="900" data-aos-delay="400">
+        <div class="flex items-center gap-2 text-white/75 text-sm">
+          <i class="fa-solid fa-shield-halved" style="color:#00C2CB;"></i>
+          CFO Credenciada
+        </div>
+        <div class="flex items-center gap-2 text-white/75 text-sm">
+          <i class="fa-solid fa-cube" style="color:#00C2CB;"></i>
+          Tomografia 3D
+        </div>
+        <div class="flex items-center gap-2 text-white/75 text-sm">
+          <i class="fa-solid fa-star-half-stroke" style="color:#00C2CB;"></i>
+          +3.500 Pacientes
+        </div>
+        <div class="flex items-center gap-2 text-white/75 text-sm">
+          <i class="fa-solid fa-certificate" style="color:#00C2CB;"></i>
+          Implantes com Garantia
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-1.5 animate-bounce">
+    <span class="text-white/50 text-[0.65rem] tracking-widest uppercase">Explore</span>
+    <i class="fa-solid fa-chevron-down text-white/50 text-xs"></i>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     COUNTERS (números de impacto)
+══════════════════════════════════════════ -->
+<section class="grad-main py-14 px-4">
+  <div class="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
+    <div class="counter-wrap p-6" data-aos="zoom-in" data-aos-delay="0">
+      <p class="text-4xl font-serif text-white mb-1"><span class="counter" data-target="3500">0</span>+</p>
+      <p class="text-white/70 text-xs font-semibold tracking-widest uppercase">Pacientes Atendidos</p>
+    </div>
+    <div class="counter-wrap p-6" data-aos="zoom-in" data-aos-delay="100">
+      <p class="text-4xl font-serif text-white mb-1"><span class="counter" data-target="12">0</span>+</p>
+      <p class="text-white/70 text-xs font-semibold tracking-widest uppercase">Anos de Experiência</p>
+    </div>
+    <div class="counter-wrap p-6" data-aos="zoom-in" data-aos-delay="200">
+      <p class="text-4xl font-serif text-white mb-1"><span class="counter" data-target="850">0</span>+</p>
+      <p class="text-white/70 text-xs font-semibold tracking-widest uppercase">Implantes Realizados</p>
+    </div>
+    <div class="counter-wrap p-6" data-aos="zoom-in" data-aos-delay="300">
+      <p class="text-4xl font-serif text-white mb-1"><span class="counter" data-target="97">0</span>%</p>
+      <p class="text-white/70 text-xs font-semibold tracking-widest uppercase">Índice de Satisfação</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     SOBRE
+══════════════════════════════════════════ -->
+<section id="sobre" class="py-20 sm:py-28 px-4 sm:px-6 max-w-7xl mx-auto">
+  <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+    <!-- Imagem composta -->
+    <div class="relative" data-aos="fade-right" data-aos-duration="900">
+      <div class="ba-card shadow-2xl">
+        <img src="https://img.freepik.com/free-photo/dentist-team-with-patient_23-2149005893.jpg"
+             alt="Equipe especializada da Clínica Odonto Prime em Bauru SP"
+             loading="lazy" />
+      </div>
+      <!-- Badge CFO -->
+      <div class="absolute -bottom-6 -right-4 sm:-right-8 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3 border border-cyan-light"
+           data-aos="fade-left" data-aos-delay="400">
+        <div class="w-12 h-12 grad-cyan rounded-xl flex items-center justify-center shadow-md">
+          <i class="fa-solid fa-medal text-white text-lg"></i>
+        </div>
+        <div>
+          <p class="text-xs text-slate-dark font-medium">Credenciamento</p>
+          <p class="text-sm font-bold text-navy">CFO · CRO-SP</p>
+        </div>
+      </div>
+      <!-- Badge avaliação -->
+      <div class="absolute -top-6 -left-4 sm:-left-8 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3"
+           data-aos="fade-right" data-aos-delay="400">
+        <div class="w-12 h-12 grad-cyan rounded-xl flex items-center justify-center shadow-md">
+          <i class="fa-brands fa-google text-white text-lg"></i>
+        </div>
+        <div>
+          <div class="stars text-xs mb-0.5">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-sm font-bold text-navy">4.9 · 448 avaliações</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Texto -->
+    <div data-aos="fade-left" data-aos-duration="900">
+      <div class="badge-section mb-5">
+        <i class="fa-solid fa-house-medical text-xs"></i> Sobre a Clínica
+      </div>
+      <h2 class="font-serif text-4xl sm:text-5xl text-navy leading-tight mb-5">
+        Ciência e arte a serviço<br />
+        <span class="text-grad">do seu sorriso</span>
+      </h2>
+      <p class="text-slate-dark leading-relaxed mb-5 text-sm sm:text-base">
+        A Odonto Prime nasceu em 2012 com um propósito claro: entregar odontologia de alto padrão com a humanização que os pacientes merecem. Somos referência em Bauru, reunindo especialistas em implantodontia, ortodontia, endodontia e estética dental.
+      </p>
+      <p class="text-slate-dark leading-relaxed mb-8 text-sm sm:text-base">
+        Contamos com tomógrafo 3D próprio, sala de esterilização classe B e materiais certificados por entidades internacionais, garantindo segurança e previsibilidade em cada procedimento.
+      </p>
+
+      <!-- Checklist -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+        
+
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 grad-cyan rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5 shadow">
+            <i class="fa-solid fa-microscope text-white text-xs"></i>
+          </div>
+          <div><p class="font-semibold text-navy text-sm">Tomógrafo 3D Próprio</p><p class="text-slate-dark text-xs">Diagnóstico preciso in loco</p></div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 grad-cyan rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5 shadow">
+            <i class="fa-solid fa-vial text-white text-xs"></i>
+          </div>
+          <div><p class="font-semibold text-navy text-sm">Esterilização Classe B</p><p class="text-slate-dark text-xs">Normas ANVISA e CFO</p></div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 grad-cyan rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5 shadow">
+            <i class="fa-solid fa-user-doctor text-white text-xs"></i>
+          </div>
+          <div><p class="font-semibold text-navy text-sm">8 Especialistas</p><p class="text-slate-dark text-xs">Cada área coberta</p></div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 grad-cyan rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5 shadow">
+            <i class="fa-solid fa-credit-card text-white text-xs"></i>
+          </div>
+          <div><p class="font-semibold text-navy text-sm">Parcelamento Facilitado</p><p class="text-slate-dark text-xs">Em até 24x sem juros</p></div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/5514991234567?text=Olá!%20Quero%20conhecer%20a%20Odonto%20Prime."
+         target="_blank" rel="noopener"
+         class="btn-main inline-flex items-center gap-2 text-sm">
+        <i class="fa-solid fa-calendar-check"></i>
+        Agendar Avaliação Gratuita
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     TRATAMENTOS
+══════════════════════════════════════════ -->
+<section id="servicos" class="py-20 sm:py-28 px-4 sm:px-6" style="background:#F4F7FA;">
+  <div class="max-w-7xl mx-auto">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <div class="badge-section mb-4"><i class="fa-solid fa-tooth text-xs"></i> Especialidades</div>
+      <h2 class="font-serif text-4xl sm:text-5xl text-navy mb-4">
+        Nossos <span class="text-grad">Tratamentos</span>
+      </h2>
+      <div class="ornament mb-4">
+        <div class="ornament-line"></div>
+        <i class="fa-solid fa-star" style="color:#00C2CB; font-size:0.7rem;"></i>
+        <div class="ornament-line"></div>
+      </div>
+      <p class="text-slate-dark max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
+        Do diagnóstico ao resultado final, cada tratamento é planejado com tecnologia avançada e executado por especialistas certificados.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Implantes -->
+      <article class="serv-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="overflow-hidden">
+          <img class="card-img"
+               src="https://img.freepik.com/premium-photo/cropped-shot-doctor-patient-choosing-tooth-implants-modern-dental-clinic_8544-1604.jpg?uid=R10284493&ga=GA1.1.1856469328.1760030942&semt=ais_hybrid&w=740&q=80"
+               alt="Implante dentário em Bauru SP - Clínica Odonto Prime"
+               loading="lazy" />
+        </div>
+        <div class="serv-icon"><i class="fa-solid fa-tooth text-white"></i></div>
+        <div class="p-6 pt-4 text-center">
+          <span class="text-[0.65rem] font-bold tracking-widest uppercase" style="color:#00C2CB;">Alta demanda</span>
+          <h3 class="font-serif text-xl text-navy mt-1 mb-2">Implante Dentário</h3>
+          <p class="text-slate-dark text-sm leading-relaxed mb-4">Recupere seu sorriso com implantes de titânio de alta pureza. Planejamento digital 3D, protocolo All-on-4 e All-on-6 disponíveis. Garantia vitalícia.</p>
+          <a href="https://wa.me/5514991234567?text=Quero%20saber%20sobre%20Implante%20Dentário." target="_blank" rel="noopener"
+             class="text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-1.5 hover:gap-3 transition-all" style="color:#00C2CB;">
+            Saiba mais <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Ortodontia -->
+      <article class="serv-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="overflow-hidden">
+          <img class="card-img"
+               src="https://img.freepik.com/premium-photo/portrt-teen-girl-showing-dental-braces-isolated_1346048-75215.jpg?uid=R10284493&ga=GA1.1.1856469328.1760030942&semt=ais_hybrid&w=740&q=80"
+               alt="Ortodontia e aparelho dentário em Bauru SP"
+               loading="lazy" />
+        </div>
+        <div class="serv-icon"><i class="fa-solid fa-align-center text-white"></i></div>
+        <div class="p-6 pt-4 text-center">
+          <span class="text-[0.65rem] font-bold tracking-widest uppercase" style="color:#00C2CB;">Invisível disponível</span>
+          <h3 class="font-serif text-xl text-navy mt-1 mb-2">Ortodontia</h3>
+          <p class="text-slate-dark text-sm leading-relaxed mb-4">Aparelhos metálicos, estéticos e alinhadores transparentes Invisalign. Corrija o alinhamento e tenha o sorriso que você merece, com conforto e discrição.</p>
+          <a href="https://wa.me/5514991234567?text=Quero%20saber%20sobre%20Ortodontia." target="_blank" rel="noopener"
+             class="text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-1.5 hover:gap-3 transition-all" style="color:#00C2CB;">
+            Saiba mais <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Lentes de Contato -->
+      <article class="serv-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="overflow-hidden">
+          <img class="card-img"
+               src="https://img.freepik.com/free-photo/close-up-dentist-instruments_23-2151042897.jpg?uid=R10284493&ga=GA1.1.1856469328.1760030942&semt=ais_hybrid&w=740&q=80"
+               alt="Lente de contato dental e faceta em Bauru SP"
+               loading="lazy" />
+        </div>
+        <div class="serv-icon"><i class="fa-solid fa-star text-white"></i></div>
+        <div class="p-6 pt-4 text-center">
+          <span class="text-[0.65rem] font-bold tracking-widest uppercase" style="color:#00C2CB;">Sem desgaste</span>
+          <h3 class="font-serif text-xl text-navy mt-1 mb-2">Lentes de Contato Dental</h3>
+          <p class="text-slate-dark text-sm leading-relaxed mb-4">Facetas ultrafinas de porcelana que transformam cor, forma e tamanho dos dentes. Resultado natural e duradouro, sem desgaste ou com mínima intervenção.</p>
+          <a href="https://wa.me/5514991234567?text=Quero%20saber%20sobre%20Lentes%20de%20Contato%20Dental." target="_blank" rel="noopener"
+             class="text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-1.5 hover:gap-3 transition-all" style="color:#00C2CB;">
+            Saiba mais <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Clareamento -->
+      <article class="serv-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="overflow-hidden">
+          <img class="card-img"
+               src="https://img.freepik.com/free-photo/female-patient-receiving-dental-treatment_107420-65417.jpg?uid=R10284493&ga=GA1.1.1856469328.1760030942&semt=ais_hybrid&w=740&q=80"
+               alt="Clareamento dental a laser em Bauru SP"
+               loading="lazy" />
+        </div>
+        <div class="serv-icon"><i class="fa-solid fa-sun text-white"></i></div>
+        <div class="p-6 pt-4 text-center">
+          <span class="text-[0.65rem] font-bold tracking-widest uppercase" style="color:#00C2CB;">Resultado na 1ª sessão</span>
+          <h3 class="font-serif text-xl text-navy mt-1 mb-2">Clareamento Dental</h3>
+          <p class="text-slate-dark text-sm leading-relaxed mb-4">Clareamento a laser de consultório com tecnologia LED. Até 8 tons mais claro em uma única sessão, com proteção do esmalte e sem sensibilidade excessiva.</p>
+          <a href="https://wa.me/5514991234567?text=Quero%20saber%20sobre%20Clareamento%20Dental." target="_blank" rel="noopener"
+             class="text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-1.5 hover:gap-3 transition-all" style="color:#00C2CB;">
+            Saiba mais <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Endodontia -->
+      <article class="serv-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="overflow-hidden">
+          <img class="card-img"
+               src="https://img.freepik.com/free-photo/dentist-assistant-with-tool-makes-some-manipulations-patient-s-mouth_140725-7689.jpg?uid=R10284493&ga=GA1.1.1856469328.1760030942&semt=ais_hybrid&w=740&q=80"
+               alt="Tratamento de canal endodontia em Bauru SP"
+               loading="lazy" />
+        </div>
+        <div class="serv-icon"><i class="fa-solid fa-syringe text-white"></i></div>
+        <div class="p-6 pt-4 text-center">
+          <span class="text-[0.65rem] font-bold tracking-widest uppercase" style="color:#00C2CB;">Sem dor</span>
+          <h3 class="font-serif text-xl text-navy mt-1 mb-2">Endodontia</h3>
+          <p class="text-slate-dark text-sm leading-relaxed mb-4">Tratamento de canal com localizador apical eletrônico e rotação mecanizada. Procedimento indolor, rápido e com alta taxa de sucesso. Salve seu dente natural.</p>
+          <a href="https://wa.me/5514991234567?text=Quero%20saber%20sobre%20Endodontia." target="_blank" rel="noopener"
+             class="text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-1.5 hover:gap-3 transition-all" style="color:#00C2CB;">
+            Saiba mais <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Harmonização Orofacial -->
+      <article class="serv-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="overflow-hidden">
+          <img class="card-img"
+               src="https://img.freepik.com/premium-photo/skin-care-cosmetics-concept-cosmetics-woman-face-skin-carenatural-makeup-touching-face_1368762-6392.jpg?uid=R10284493&ga=GA1.1.1856469328.1760030942&semt=ais_hybrid&w=740&q=80"
+               alt="Harmonização orofacial em Bauru SP"
+               loading="lazy" />
+        </div>
+        <div class="serv-icon"><i class="fa-solid fa-face-smile text-white"></i></div>
+        <div class="p-6 pt-4 text-center">
+          <span class="text-[0.65rem] font-bold tracking-widest uppercase" style="color:#00C2CB;">Exclusivo</span>
+          <h3 class="font-serif text-xl text-navy mt-1 mb-2">Harmonização Orofacial</h3>
+          <p class="text-slate-dark text-sm leading-relaxed mb-4">Botox, preenchimento labial e mento para harmonizar o terço inferior do rosto. Resultado natural que valoriza a beleza e o sorriso em conjunto.</p>
+          <a href="https://wa.me/5514991234567?text=Quero%20saber%20sobre%20Harmonização%20Orofacial." target="_blank" rel="noopener"
+             class="text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-1.5 hover:gap-3 transition-all" style="color:#00C2CB;">
+            Saiba mais <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     TECNOLOGIA
+══════════════════════════════════════════ -->
+<section id="tecnologia" class="py-20 sm:py-28 px-4 sm:px-6 max-w-7xl mx-auto">
+  <div class="text-center mb-14" data-aos="fade-up">
+    <div class="badge-section mb-4"><i class="fa-solid fa-microchip text-xs"></i> Infraestrutura</div>
+    <h2 class="font-serif text-4xl sm:text-5xl text-navy mb-4">
+      Tecnologia que você<br /><span class="text-grad">só encontra aqui</span>
+    </h2>
+    <div class="ornament">
+      <div class="ornament-line"></div>
+      <i class="fa-solid fa-star" style="color:#00C2CB; font-size:0.7rem;"></i>
+      <div class="ornament-line"></div>
+    </div>
+  </div>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+    <div class="tech-card" data-aos="fade-up" data-aos-delay="0">
+      <div class="w-14 h-14 grad-cyan rounded-xl flex items-center justify-center mb-4 shadow">
+        <i class="fa-solid fa-cube text-white text-xl"></i>
+      </div>
+      <h3 class="font-serif text-lg text-navy mb-2">Tomógrafo 3D</h3>
+      <p class="text-slate-dark text-sm leading-relaxed">Planejamento cirúrgico digital com imagem volumétrica de alta resolução. Diagnóstico preciso antes de qualquer intervenção.</p>
+    </div>
+
+    <div class="tech-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="w-14 h-14 grad-cyan rounded-xl flex items-center justify-center mb-4 shadow">
+        <i class="fa-solid fa-camera text-white text-xl"></i>
+      </div>
+      <h3 class="font-serif text-lg text-navy mb-2">Scanner Intraoral</h3>
+      <p class="text-slate-dark text-sm leading-relaxed">Moldagem digital sem silicone. Modelos virtuais precisos para próteses, lentes e alinhadores com total conforto para o paciente.</p>
+    </div>
+
+    <div class="tech-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="w-14 h-14 grad-cyan rounded-xl flex items-center justify-center mb-4 shadow">
+        <i class="fa-solid fa-lightbulb text-white text-xl"></i>
+      </div>
+      <h3 class="font-serif text-lg text-navy mb-2">LED de Clareamento</h3>
+      <p class="text-slate-dark text-sm leading-relaxed">Sistema de fotoativação de alta potência para clareamento a laser. Resultado de até 8 tons mais claro em sessão única de 45 minutos.</p>
+    </div>
+
+    <div class="tech-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="w-14 h-14 grad-cyan rounded-xl flex items-center justify-center mb-4 shadow">
+        <i class="fa-solid fa-shield-virus text-white text-xl"></i>
+      </div>
+      <h3 class="font-serif text-lg text-navy mb-2">Autoclave Classe B</h3>
+      <p class="text-slate-dark text-sm leading-relaxed">Esterilização com ciclo de vácuo fracionado. Elimina 100% dos microrganismos, garantindo segurança máxima em todos os procedimentos.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     COMO FUNCIONA (STEPS)
+══════════════════════════════════════════ -->
+<section class="py-20 px-4 sm:px-6" style="background:#F4F7FA;">
+  <div class="max-w-3xl mx-auto">
+    <div class="text-center mb-14" data-aos="fade-up">
+      <div class="badge-section mb-4"><i class="fa-solid fa-route text-xs"></i> Jornada do Paciente</div>
+      <h2 class="font-serif text-3xl sm:text-4xl text-navy">
+        Do primeiro contato ao<br /><span class="text-grad">sorriso transformado</span>
+      </h2>
+    </div>
+
+    <div>
+      <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="0">
+        <div class="flex flex-col items-center flex-shrink-0">
+          <div class="w-12 h-12 grad-cyan rounded-full flex items-center justify-center shadow-lg">
+            <span class="text-white font-bold">1</span>
+          </div>
+          <div class="step-line"></div>
+        </div>
+        <div class="pb-8">
+          <h4 class="font-serif text-lg text-navy mb-1">Contato & Agendamento</h4>
+          <p class="text-slate-dark text-sm leading-relaxed">Fale pelo WhatsApp ou preencha o formulário. Nossa equipe responde em minutos e agenda sua avaliação no melhor horário para você.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="100">
+        <div class="flex flex-col items-center flex-shrink-0">
+          <div class="w-12 h-12 grad-cyan rounded-full flex items-center justify-center shadow-lg">
+            <span class="text-white font-bold">2</span>
+          </div>
+          <div class="step-line"></div>
+        </div>
+        <div class="pb-8">
+          <h4 class="font-serif text-lg text-navy mb-1">Avaliação Gratuita & Diagnóstico</h4>
+          <p class="text-slate-dark text-sm leading-relaxed">Na consulta, nosso especialista realiza exame clínico completo, coleta raio-X ou tomografia se necessário e apresenta o diagnóstico detalhado.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="200">
+        <div class="flex flex-col items-center flex-shrink-0">
+          <div class="w-12 h-12 grad-cyan rounded-full flex items-center justify-center shadow-lg">
+            <span class="text-white font-bold">3</span>
+          </div>
+          <div class="step-line"></div>
+        </div>
+        <div class="pb-8">
+          <h4 class="font-serif text-lg text-navy mb-1">Plano de Tratamento Personalizado</h4>
+          <p class="text-slate-dark text-sm leading-relaxed">Apresentamos um plano completo, com etapas, prazos e opções de parcelamento. Você decide com transparência e sem pressão.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="300">
+        <div class="flex flex-col items-center flex-shrink-0">
+          <div class="w-12 h-12 grad-cyan rounded-full flex items-center justify-center shadow-lg">
+            <span class="text-white font-bold">4</span>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-serif text-lg text-navy mb-1">Tratamento & Acompanhamento</h4>
+          <p class="text-slate-dark text-sm leading-relaxed">Realizamos o tratamento com conforto e segurança. Após, fazemos acompanhamento periódico para garantir o resultado a longo prazo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     RESULTADOS (Antes e Depois)
+══════════════════════════════════════════ -->
+<!-- <section id="resultados" class="py-20 sm:py-28 px-4 sm:px-6 max-w-7xl mx-auto">
+  <div class="text-center mb-14" data-aos="fade-up">
+    <div class="badge-section mb-4"><i class="fa-solid fa-images text-xs"></i> Transformações Reais</div>
+    <h2 class="font-serif text-4xl sm:text-5xl text-navy mb-4">
+      Resultados que<br /><span class="text-grad">falam por si</span>
+    </h2>
+    <div class="ornament">
+      <div class="ornament-line"></div>
+      <i class="fa-solid fa-star" style="color:#00C2CB; font-size:0.7rem;"></i>
+      <div class="ornament-line"></div>
+    </div>
+    <p class="text-slate-dark mt-4 text-sm max-w-md mx-auto">Casos reais de pacientes que transformaram o sorriso e a autoestima. Resultados com responsabilidade clínica e ética.</p>
+  </div>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div data-aos="fade-up" data-aos-delay="0">
+      <div class="ba-card shadow-lg mb-3">
+        <img src="https://img.freepik.com/free-photo/woman-showing-her-beautiful-smile_23-2148029385.jpg"
+             alt="Resultado lente de contato dental Odonto Prime Bauru" loading="lazy" />
+        <div class="ba-label">Lentes de Contato</div>
+      </div>
+      <p class="text-sm font-semibold text-navy text-center">Lentes de Porcelana · 10 unidades</p>
+      <p class="text-xs text-slate-dark text-center mt-0.5">Resultado em 2 sessões · Paciente Camila, 32 anos</p>
+    </div>
+
+    <div data-aos="fade-up" data-aos-delay="100">
+      <div class="ba-card shadow-lg mb-3">
+        <img src="https://img.freepik.com/free-photo/beautiful-woman-smiling-showing-healthy-teeth_23-2148029390.jpg"
+             alt="Resultado clareamento dental a laser Bauru" loading="lazy" />
+        <div class="ba-label">Clareamento Laser</div>
+      </div>
+      <p class="text-sm font-semibold text-navy text-center">Clareamento a Laser · 1 sessão</p>
+      <p class="text-xs text-slate-dark text-center mt-0.5">8 tons mais claro · Paciente Rafaela, 28 anos</p>
+    </div>
+
+    <div data-aos="fade-up" data-aos-delay="200">
+      <div class="ba-card shadow-lg mb-3">
+        <img src="https://img.freepik.com/free-photo/close-up-man-smiling_23-2148104098.jpg"
+             alt="Resultado implante dentário All-on-4 Bauru" loading="lazy" />
+        <div class="ba-label">All-on-4</div>
+      </div>
+      <p class="text-sm font-semibold text-navy text-center">Implante All-on-4 Superior</p>
+      <p class="text-xs text-slate-dark text-center mt-0.5">Carga imediata · Paciente Roberto, 54 anos</p>
+    </div>
+  </div>
+</section> -->
+
+
+<!-- ══════════════════════════════════════════
+     PARALLAX CTA
+══════════════════════════════════════════ -->
+<section class="parallax-cta py-28 px-4 relative overflow-hidden">
+  <div class="relative z-10 max-w-3xl mx-auto text-center">
+    <div class="badge-section badge-white mb-6" data-aos="fade-down">
+      <i class="fa-solid fa-gift text-xs"></i> Promoção Limitada
+    </div>
+    <h2 class="font-serif text-4xl sm:text-5xl text-white mb-5" data-aos="fade-up" data-aos-delay="100">
+      Avaliação + Plano de<br />
+      <span style="color:#00C2CB;">tratamento gratuitos</span>
+    </h2>
+    <p class="text-white/75 text-base sm:text-lg mb-8 leading-relaxed" data-aos="fade-up" data-aos-delay="200">
+      Agende agora e receba diagnóstico completo com exame clínico e raio-X panorâmico sem nenhum custo. Vagas limitadas por mês.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="300">
+      <a href="https://wa.me/5514991234567?text=Quero%20minha%20avaliação%20gratuita%20na%20Odonto%20Prime!"
+         target="_blank" rel="noopener"
+         class="btn-main flex items-center justify-center gap-2 text-sm">
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+        Quero Minha Avaliação Grátis!
+      </a>
+      <a href="tel:+5514991234567" class="btn-outline flex items-center justify-center gap-2 text-sm">
+        <i class="fa-solid fa-phone"></i>
+        (14) 99123-4567
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     PLANOS (Pricing)
+══════════════════════════════════════════ -->
+<section class="py-20 sm:py-28 px-4 sm:px-6" style="background:#F4F7FA;">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-14" data-aos="fade-up">
+      <div class="badge-section mb-4"><i class="fa-solid fa-tags text-xs"></i> Planos & Pacotes</div>
+      <h2 class="font-serif text-4xl sm:text-5xl text-navy mb-4">
+        Planos de <span class="text-grad">manutenção</span>
+      </h2>
+      <p class="text-slate-dark text-sm max-w-md mx-auto">Cuide da sua saúde bucal com economia e previsibilidade. Ideal para toda a família.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-8 items-start">
+
+      <!-- Básico -->
+      <div class="plan-card p-7" data-aos="fade-up" data-aos-delay="0">
+        <div class="w-12 h-12 grad-cyan rounded-xl flex items-center justify-center mb-4 shadow">
+          <i class="fa-solid fa-leaf text-white"></i>
+        </div>
+        <h3 class="font-serif text-2xl text-navy mb-1">Básico</h3>
+        <p class="text-xs text-slate-dark mb-4">Prevenção e saúde</p>
+        <div class="text-3xl font-bold text-navy mb-1">R$ 89<span class="text-base font-normal text-slate-dark">/mês</span></div>
+        <p class="text-xs text-slate-dark mb-6">Cobrança mensal · Sem fidelidade</p>
+        <ul class="space-y-3 text-sm text-slate-dark mb-8">
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> 2 consultas preventivas/ano</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Limpeza dentária semestral</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Raio-X anual incluído</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Atendimento de urgência</li>
+          <li class="flex items-center gap-2 text-gray-300"><i class="fa-solid fa-xmark"></i> Desconto em tratamentos</li>
+        </ul>
+        <a href="https://wa.me/5514991234567?text=Quero%20contratar%20o%20Plano%20Básico." target="_blank" rel="noopener"
+           class="btn-ghost-navy w-full flex items-center justify-center gap-2 text-sm">
+          Contratar Plano
+        </a>
+      </div>
+
+      <!-- Prime (featured) -->
+      <div class="plan-card featured p-7 relative" data-aos="fade-up" data-aos-delay="100">
+        <div class="absolute -top-4 left-1/2 -translate-x-1/2">
+          <span class="grad-cyan text-white text-xs font-bold px-4 py-1.5 rounded-full shadow-lg tracking-wider">MAIS POPULAR</span>
+        </div>
+        <div class="w-12 h-12 grad-cyan rounded-xl flex items-center justify-center mb-4 shadow">
+          <i class="fa-solid fa-crown text-white"></i>
+        </div>
+        <h3 class="font-serif text-2xl text-navy mb-1">Prime</h3>
+        <p class="text-xs text-slate-dark mb-4">Completo e vantajoso</p>
+        <div class="text-3xl font-bold text-navy mb-1">R$ 149<span class="text-base font-normal text-slate-dark">/mês</span></div>
+        <p class="text-xs text-slate-dark mb-6">Cobrança mensal · Fidelidade 12 meses</p>
+        <ul class="space-y-3 text-sm text-slate-dark mb-8">
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> 4 consultas preventivas/ano</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Limpeza dentária trimestral</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Raio-X + tomografia anual</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Urgência prioritária 24h</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> 20% desconto em tratamentos</li>
+        </ul>
+        <a href="https://wa.me/5514991234567?text=Quero%20contratar%20o%20Plano%20Prime." target="_blank" rel="noopener"
+           class="btn-main w-full flex items-center justify-center gap-2 text-sm">
+          Contratar Plano <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <!-- Família -->
+      <div class="plan-card p-7" data-aos="fade-up" data-aos-delay="200">
+        <div class="w-12 h-12 grad-cyan rounded-xl flex items-center justify-center mb-4 shadow">
+          <i class="fa-solid fa-people-roof text-white"></i>
+        </div>
+        <h3 class="font-serif text-2xl text-navy mb-1">Família</h3>
+        <p class="text-xs text-slate-dark mb-4">Até 4 pessoas</p>
+        <div class="text-3xl font-bold text-navy mb-1">R$ 299<span class="text-base font-normal text-slate-dark">/mês</span></div>
+        <p class="text-xs text-slate-dark mb-6">Cobrança mensal · Fidelidade 12 meses</p>
+        <ul class="space-y-3 text-sm text-slate-dark mb-8">
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Tudo do Plano Prime</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Até 4 dependentes</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> 25% desconto em tratamentos</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Atendimento pediatric incluído</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check" style="color:#00C2CB;"></i> Gestora de conta dedicada</li>
+        </ul>
+        <a href="https://wa.me/5514991234567?text=Quero%20contratar%20o%20Plano%20Família." target="_blank" rel="noopener"
+           class="btn-ghost-navy w-full flex items-center justify-center gap-2 text-sm">
+          Contratar Plano
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     DEPOIMENTOS
+══════════════════════════════════════════ -->
+<section id="depoimentos" class="py-20 sm:py-28 px-4 sm:px-6 max-w-7xl mx-auto">
+  <div class="text-center mb-14" data-aos="fade-up">
+    <div class="badge-section mb-4"><i class="fa-solid fa-comments text-xs"></i> Depoimentos</div>
+    <h2 class="font-serif text-4xl sm:text-5xl text-navy mb-4">
+      Histórias de<br /><span class="text-grad">transformação</span>
+    </h2>
+    <div class="ornament">
+      <div class="ornament-line"></div>
+      <i class="fa-solid fa-star" style="color:#00C2CB; font-size:0.7rem;"></i>
+      <div class="ornament-line"></div>
+    </div>
+  </div>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <article class="test-card p-7" data-aos="fade-up" data-aos-delay="0">
+      <div class="stars text-sm mb-4">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <p class="text-slate-dark text-sm leading-relaxed mb-6 italic">
+        "Fiz implante All-on-4 e minha vida mudou completamente. Voltei a sorrir sem esconder os dentes. O Dr. Lucas foi incrível, explicou tudo com clareza. Melhor investimento que já fiz!"
+      </p>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 grad-cyan rounded-full flex items-center justify-center text-white font-bold text-sm shadow">R</div>
+        <div>
+          <p class="font-semibold text-navy text-sm">Roberto Andrade</p>
+          <p class="text-slate-dark text-xs">Implante All-on-4 · 54 anos</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="test-card p-7" data-aos="fade-up" data-aos-delay="100">
+      <div class="stars text-sm mb-4">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <p class="text-slate-dark text-sm leading-relaxed mb-6 italic">
+        "As lentes de contato ficaram perfeitas! Resultado natural, dentes alinhados e com a cor certa. A equipe é super profissional e o atendimento desde o primeiro contato foi impecável."
+      </p>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 grad-cyan rounded-full flex items-center justify-center text-white font-bold text-sm shadow">C</div>
+        <div>
+          <p class="font-semibold text-navy text-sm">Camila Ferreira</p>
+          <p class="text-slate-dark text-xs">Lentes de Contato · 32 anos</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="test-card p-7" data-aos="fade-up" data-aos-delay="200">
+      <div class="stars text-sm mb-4">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <p class="text-slate-dark text-sm leading-relaxed mb-6 italic">
+        "Clareamento incrível! 8 tons mais claro em 1 hora. Eu tinha medo de sensibilidade mas não senti nada. Profissionais cuidadosos, clínica moderna. Super recomendo a todos!"
+      </p>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 grad-cyan rounded-full flex items-center justify-center text-white font-bold text-sm shadow">M</div>
+        <div>
+          <p class="font-semibold text-navy text-sm">Mariana Costa</p>
+          <p class="text-slate-dark text-xs">Clareamento a Laser · 26 anos</p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- Google Badge -->
+  <div class="text-center mt-10" data-aos="fade-up">
+    <div class="inline-flex items-center gap-4 bg-white rounded-2xl px-6 py-4 shadow-md border border-cyan-light">
+      <i class="fa-brands fa-google text-2xl" style="color:#4285F4;"></i>
+      <div class="text-left">
+        <div class="stars text-sm">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-navy font-bold text-sm">4.9 no Google</p>
+      </div>
+      <div class="h-8 w-px bg-gray-100"></div>
+      <p class="text-slate-dark text-xs">+448 avaliações<br />verificadas</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     FAQ
+══════════════════════════════════════════ -->
+<section id="faq" class="py-20 sm:py-28 px-4 sm:px-6" style="background:#F4F7FA;">
+  <div class="max-w-3xl mx-auto">
+    <div class="text-center mb-12" data-aos="fade-up">
+      <div class="badge-section mb-4"><i class="fa-solid fa-circle-question text-xs"></i> Perguntas Frequentes</div>
+      <h2 class="font-serif text-4xl sm:text-5xl text-navy">
+        Dúvidas <span class="text-grad">frequentes</span>
+      </h2>
+    </div>
+
+    <div data-aos="fade-up" data-aos-delay="100">
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Quanto tempo dura um implante dentário?
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </button>
+        <div class="faq-body">
+          <p>Com os cuidados corretos de higiene e manutenção, um implante de titânio pode durar a vida inteira. Realizamos revisões anuais para garantir a longevidade e osseointegração perfeita.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          O clareamento dental danifica o esmalte?
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </button>
+        <div class="faq-body">
+          <p>Não, quando realizado por profissional habilitado com produtos certificados. Nosso protocolo inclui dessensibilizantes e proteção gengival, minimizando qualquer desconforto.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Qual a diferença entre aparelho fixo e alinhadores invisíveis?
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </button>
+        <div class="faq-body">
+          <p>O aparelho fixo usa bráquetes colados nos dentes — mais indicado para casos complexos. Os alinhadores (Invisalign) são removíveis, praticamente invisíveis e permitem higienização normal. Ambos têm eficácia comprovada; o ortodontista indica o melhor para seu caso.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Lentes de contato dental exigem desgaste dos dentes?
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </button>
+        <div class="faq-body">
+          <p>Depende do caso. As ultra-thin lenses modernas muitas vezes não exigem desgaste ou exigem mínimo preparo. Na avaliação gratuita analisamos seu sorriso e indicamos o tipo adequado para resultado natural e seguro.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Vocês aceitam planos odontológicos?
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </button>
+        <div class="faq-body">
+          <p>Aceitamos os principais planos como Amil, SulAmérica, Bradesco Saúde e outros. Além disso, oferecemos parcelamento próprio em até 24x sem juros no cartão para os tratamentos não cobertos pelo plano.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          O tratamento de canal (endodontia) é doloroso?
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </button>
+        <div class="faq-body">
+          <p>Com a anestesia adequada e nossa tecnologia de rotação mecanizada, o tratamento é praticamente indolor. A dor que muitos sentem antes do canal é da infecção — o procedimento em si resolve o problema com conforto.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     CONTATO & LOCALIZAÇÃO
+══════════════════════════════════════════ -->
+<section id="contato" class="py-20 sm:py-28 px-4 sm:px-6 max-w-7xl mx-auto">
+  <div class="text-center mb-14" data-aos="fade-up">
+    <div class="badge-section mb-4"><i class="fa-solid fa-location-dot text-xs"></i> Localização</div>
+    <h2 class="font-serif text-4xl sm:text-5xl text-navy mb-4">
+      Venha nos <span class="text-grad">visitar</span>
+    </h2>
+    <div class="ornament">
+      <div class="ornament-line"></div>
+      <i class="fa-solid fa-star" style="color:#00C2CB; font-size:0.7rem;"></i>
+      <div class="ornament-line"></div>
+    </div>
+  </div>
+
+  <div class="grid lg:grid-cols-2 gap-12 items-start">
+
+    <!-- Info -->
+    <div class="space-y-5" data-aos="fade-right">
+      <div class="bg-white rounded-2xl p-6 border border-cyan-light flex items-start gap-5 shadow-sm hover:shadow-md transition-shadow">
+        <div class="w-12 h-12 grad-cyan rounded-xl flex items-center justify-center flex-shrink-0 shadow">
+          <i class="fa-solid fa-location-dot text-white"></i>
+        </div>
+        <div>
+          <h4 class="font-semibold text-navy mb-1">Endereço</h4>
+          <p class="text-slate-dark text-sm leading-relaxed">Av. Nações Unidas, 1234 – Sala 201<br />Centro – Bauru/SP · CEP 17010-100</p>
+          <a href="https://maps.google.com/?q=Bauru+SP" target="_blank" rel="noopener"
+             class="text-xs font-semibold mt-1 inline-flex items-center gap-1 hover:underline" style="color:#00C2CB;">
+            Ver no Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-cyan-light flex items-start gap-5 shadow-sm hover:shadow-md transition-shadow">
+        <div class="w-12 h-12 grad-cyan rounded-xl flex items-center justify-center flex-shrink-0 shadow">
+          <i class="fa-solid fa-clock text-white"></i>
+        </div>
+        <div>
+          <h4 class="font-semibold text-navy mb-2">Horários</h4>
+          <div class="space-y-1 text-sm text-slate-dark">
+            <div class="flex justify-between gap-10"><span>Segunda a Sexta</span><span class="font-bold text-navy">08h – 18h</span></div>
+            <div class="flex justify-between gap-10"><span>Sábado</span><span class="font-bold text-navy">08h – 13h</span></div>
+            <div class="flex justify-between gap-10"><span>Domingo</span><span class="font-bold" style="color:#ef4444;">Fechado</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-cyan-light flex items-start gap-5 shadow-sm hover:shadow-md transition-shadow">
+        <div class="w-12 h-12 grad-cyan rounded-xl flex items-center justify-center flex-shrink-0 shadow">
+          <i class="fa-solid fa-phone text-white"></i>
+        </div>
+        <div>
+          <h4 class="font-semibold text-navy mb-2">Contatos</h4>
+          <a href="tel:+5514991234567" class="text-sm text-slate-dark hover:text-navy block mb-1">
+            <i class="fa-solid fa-phone mr-2" style="color:#00C2CB;"></i>(14) 99123-4567
+          </a>
+          <a href="https://wa.me/5514991234567" target="_blank" rel="noopener" class="text-sm text-slate-dark hover:text-navy block mb-1">
+            <i class="fa-brands fa-whatsapp mr-2 text-green-500"></i>WhatsApp
+          </a>
+          <a href="mailto:contato@odontoprime.com.br" class="text-sm text-slate-dark hover:text-navy block">
+            <i class="fa-solid fa-envelope mr-2" style="color:#00C2CB;"></i>contato@odontoprime.com.br
+          </a>
+        </div>
+      </div>
+
+      <!-- Socials -->
+      <div class="flex gap-3">
+        <a href="#" aria-label="Instagram" class="w-11 h-11 grad-cyan rounded-xl flex items-center justify-center text-white shadow hover:-translate-y-1 transition-transform duration-300">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" aria-label="Facebook" class="w-11 h-11 grad-cyan rounded-xl flex items-center justify-center text-white shadow hover:-translate-y-1 transition-transform duration-300">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#" aria-label="TikTok" class="w-11 h-11 grad-cyan rounded-xl flex items-center justify-center text-white shadow hover:-translate-y-1 transition-transform duration-300">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+        <a href="https://wa.me/5514991234567" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-11 h-11 bg-green-500 rounded-xl flex items-center justify-center text-white shadow hover:-translate-y-1 transition-transform duration-300">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Formulário -->
+    <div data-aos="fade-left">
+      <div class="bg-white rounded-3xl p-8 shadow-lg border border-cyan-light">
+        <h3 class="font-serif text-2xl text-navy mb-2">Agende sua consulta</h3>
+        <p class="text-slate-dark text-sm mb-6">Preencha e receba nosso contato em até 30 minutos no horário comercial.</p>
+
+        <form class="space-y-4" onsubmit="return handleForm(event)">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-navy mb-1.5 tracking-wide">Nome completo *</label>
+              <input type="text" id="f-nome" required placeholder="Seu nome" class="f-input" autocomplete="name" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-navy mb-1.5 tracking-wide">WhatsApp *</label>
+              <input type="tel" id="f-tel" required placeholder="(14) 99999-9999" class="f-input" autocomplete="tel" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-navy mb-1.5 tracking-wide">Tratamento de interesse</label>
+            <select id="f-servico" class="f-input">
+              <option value="">Selecione...</option>
+              <option>Implante Dentário</option>
+              <option>Ortodontia / Aparelho</option>
+              <option>Lentes de Contato Dental</option>
+              <option>Clareamento Dental</option>
+              <option>Harmonização Orofacial</option>
+              <option>Endodontia (Canal)</option>
+              <option>Avaliação Geral</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-navy mb-1.5 tracking-wide">Melhor horário para contato</label>
+            <select id="f-horario" class="f-input">
+              <option value="">Qualquer horário</option>
+              <option>Manhã (8h – 12h)</option>
+              <option>Tarde (12h – 18h)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-navy mb-1.5 tracking-wide">Mensagem</label>
+            <textarea id="f-msg" rows="3" placeholder="Descreva brevemente sua necessidade..." class="f-input resize-none"></textarea>
+          </div>
+          <button type="submit" class="btn-main w-full flex items-center justify-center gap-2 text-sm">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            Enviar & Agendar pelo WhatsApp
+          </button>
+          <p class="text-slate-dark text-xs text-center">
+            <i class="fa-solid fa-lock text-xs mr-1"></i>
+            Dados protegidos · Não fazemos spam
+          </p>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="grad-dark text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+    <!-- Brand -->
+    <div>
+      <div class="flex items-center gap-2.5 mb-4">
+        <div class="w-9 h-9 rounded-xl grad-cyan flex items-center justify-center shadow">
+          <i class="fa-solid fa-tooth text-white text-base"></i>
+        </div>
+        <div>
+          <span class="font-bold text-lg" style="font-family:'Plus Jakarta Sans',sans-serif; letter-spacing:-0.02em;">Odonto<span style="color:#00C2CB;">Prime</span></span>
+          <span class="block text-[0.6rem] tracking-[0.2em] uppercase text-white/50">Clínica Odontológica</span>
+        </div>
+      </div>
+      <p class="text-white/50 text-sm leading-relaxed mb-5">Referência em odontologia especializada em Bauru-SP desde 2012. Ciência, arte e humanização.</p>
+      <div class="flex gap-3">
+        <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-white/60 hover:bg-cyan hover:text-white transition-all duration-300">
+          <i class="fa-brands fa-instagram text-sm"></i>
+        </a>
+        <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-white/60 hover:bg-cyan hover:text-white transition-all duration-300">
+          <i class="fa-brands fa-facebook-f text-sm"></i>
+        </a>
+        <a href="#" aria-label="TikTok" class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-white/60 hover:bg-cyan hover:text-white transition-all duration-300">
+          <i class="fa-brands fa-tiktok text-sm"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Tratamentos -->
+    <div>
+      <h4 class="font-semibold text-sm tracking-widest uppercase mb-4" style="color:#00C2CB;">Tratamentos</h4>
+      <ul class="space-y-2 text-sm text-white/50">
+        <li><a href="#" class="hover:text-white transition-colors">Implante Dentário</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">Ortodontia</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">Lentes de Contato Dental</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">Clareamento a Laser</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">Endodontia</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">Harmonização Orofacial</a></li>
+      </ul>
+    </div>
+
+    <!-- Links -->
+    <div>
+      <h4 class="font-semibold text-sm tracking-widest uppercase mb-4" style="color:#00C2CB;">A Clínica</h4>
+      <ul class="space-y-2 text-sm text-white/50">
+        <li><a href="#sobre"       class="hover:text-white transition-colors">Sobre Nós</a></li>
+        <li><a href="#tecnologia"  class="hover:text-white transition-colors">Nossa Tecnologia</a></li>
+        <li><a href="#resultados"  class="hover:text-white transition-colors">Resultados</a></li>
+        <li><a href="#depoimentos" class="hover:text-white transition-colors">Depoimentos</a></li>
+        <li><a href="#faq"         class="hover:text-white transition-colors">Perguntas Frequentes</a></li>
+        <li><a href="#contato"     class="hover:text-white transition-colors">Contato</a></li>
+      </ul>
+    </div>
+
+    <!-- Contato footer -->
+    <div>
+      <h4 class="font-semibold text-sm tracking-widest uppercase mb-4" style="color:#00C2CB;">Contato</h4>
+      <ul class="space-y-3 text-sm text-white/50">
+        <li class="flex items-start gap-2">
+          <i class="fa-solid fa-location-dot mt-0.5 flex-shrink-0" style="color:#00C2CB;"></i>
+          Av. Nações Unidas, 1234<br />Bauru – SP · CEP 17010-100
+        </li>
+        <li class="flex items-center gap-2">
+          <i class="fa-solid fa-phone flex-shrink-0" style="color:#00C2CB;"></i>
+          <a href="tel:+5514991234567" class="hover:text-white transition-colors">(14) 99123-4567</a>
+        </li>
+        <li class="flex items-center gap-2">
+          <i class="fa-brands fa-whatsapp flex-shrink-0 text-green-400"></i>
+          <a href="https://wa.me/5514991234567" target="_blank" class="hover:text-white transition-colors">WhatsApp Direto</a>
+        </li>
+        <li class="flex items-center gap-2">
+          <i class="fa-solid fa-envelope flex-shrink-0" style="color:#00C2CB;"></i>
+          <a href="mailto:contato@odontoprime.com.br" class="hover:text-white transition-colors text-xs">contato@odontoprime.com.br</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-white/30">
+      <span>© 2025 Clínica Odonto Prime. Todos os direitos reservados. · CRO-SP</span>
+      <div class="flex gap-4">
+        <a href="#" class="hover:text-white transition-colors">Política de Privacidade</a>
+        <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
+        <a href="#" class="hover:text-white transition-colors">LGPD</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════
+     WHATSAPP FLOAT
+══════════════════════════════════════════ -->
+<div class="wa-float" role="complement
+ary" aria-label="Contato via WhatsApp">
+  <span class="wa-tip">Fale conosco agora!</span>
+  <a href="https://wa.me/5514991234567?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20tratamentos%20da%20Odonto%20Prime."
+     target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     SCROLL TO TOP
+══════════════════════════════════════════ -->
+<button id="scroll-top"
+        class="scroll-top w-11 h-11 grad-cyan rounded-xl flex items-center justify-center text-white shadow-lg"
+        aria-label="Voltar ao topo"
+        onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <i class="fa-solid fa-chevron-up text-sm"></i>
+</button>
+
+
+<!-- ══════════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════════ -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  // ─── AOS Init ───────────────────────────────
+  AOS.init({
+    duration: 800,
+    once: true,
+    offset: 60,
+    easing: 'ease-out-cubic'
+  });
+
+  // ─── Navbar scroll ──────────────────────────
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // ─── Mobile menu ────────────────────────────
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+  });
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  });
+
+  // ─── Scroll to top visibility ───────────────
+  const scrollTopBtn = document.getElementById('scroll-top');
+  window.addEventListener('scroll', () => {
+    scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+  });
+
+  // ─── Counter animation ──────────────────────
+  function animateCounter(el) {
+    const target   = parseInt(el.getAttribute('data-target'));
+    const duration = 2000;
+    const step     = target / (duration / 16);
+    let current    = 0;
+    const timer = setInterval(() => {
+      current += step;
+      if (current >= target) {
+        current = target;
+        clearInterval(timer);
+      }
+      el.textContent = Math.floor(current).toLocaleString('pt-BR');
+    }, 16);
+  }
+
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCounter(entry.target);
+        counterObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('.counter').forEach(el => counterObserver.observe(el));
+
+  // ─── FAQ Accordion ──────────────────────────
+  function toggleFaq(btn) {
+    const body     = btn.nextElementSibling;
+    const isOpen   = btn.classList.contains('open');
+
+    // Fecha todos
+    document.querySelectorAll('.faq-btn').forEach(b => {
+      b.classList.remove('open');
+      b.nextElementSibling.classList.remove('open');
+    });
+
+    // Abre o clicado se estava fechado
+    if (!isOpen) {
+      btn.classList.add('open');
+      body.classList.add('open');
+    }
+  }
+
+  // ─── Form → WhatsApp ────────────────────────
+  function handleForm(e) {
+    e.preventDefault();
+
+    const nome    = document.getElementById('f-nome').value.trim();
+    const tel     = document.getElementById('f-tel').value.trim();
+    const servico = document.getElementById('f-servico').value;
+    const horario = document.getElementById('f-horario').value;
+    const msg     = document.getElementById('f-msg').value.trim();
+
+    if (!nome || !tel) {
+      alert('Por favor, preencha seu nome e WhatsApp.');
+      return false;
+    }
+
+    const text = [
+      `Olá, Odonto Prime! 😊`,
+      ``,
+      `*Nome:* ${nome}`,
+      `*WhatsApp:* ${tel}`,
+      `*Tratamento de interesse:* ${servico || 'Não informado'}`,
+      `*Melhor horário para contato:* ${horario || 'Qualquer horário'}`,
+      msg ? `*Mensagem:* ${msg}` : `Gostaria de agendar minha avaliação gratuita!`,
+      ``,
+      `Aguardo o contato! 🦷`
+    ].join('\n');
+
+    window.open(`https://wa.me/5514991234567?text=${encodeURIComponent(text)}`, '_blank');
+    return false;
+  }
+
+  // ─── Smooth scroll para âncoras ─────────────
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 72;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // ─── Active nav link no scroll ──────────────
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => {
+          link.style.color = '';
+          if (link.getAttribute('href') === '#' + entry.target.id) {
+            link.style.color = '#00C2CB';
+          }
+        });
+      }
+    });
+  }, { threshold: 0.4 });
+
+  sections.forEach(section => sectionObserver.observe(section));
+</script>
+
+</body>
+</html>
